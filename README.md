@@ -24,7 +24,7 @@ Bilingual (ES/EN) · Available for remote roles
 |---|---|---|
 | [AlquilasYa](https://alquilasya.com) | Real estate rental portal for El Salvador | Next.js, TypeScript, Neon |
 | [Kuskal](https://www.kuskal.com) | Proptech waitlist & landing platform | Next.js, TypeScript |
-| [TrabGrad](https://trabgrad.vercel.app) | University thesis tracking system | Next.js, TypeScript, Neon |
+| [Egresado App](https://egresado-app.vercel.app/) | University thesis tracking system | Next.js, TypeScript, Neon |
 | [Café de Paso](https://cafede-paso.vercel.app) | Cafeteria POS with products & closing reports | Next.js, TypeScript, Neon |
  
 ---
@@ -33,7 +33,7 @@ Bilingual (ES/EN) · Available for remote roles
  
 - **Founder & General Manager** — Animation Store SV (2019–Present)  
   Built and scaled an e-commerce platform (Laravel, PHP, MySQL) with Meta Ads & TikTok campaigns
-- **Production Assistant** — Cognella Academic Publishing (2025–Present)  
+- **Production Specialist** — Cognella Academic Publishing (2025–Present)  
   Supporting digital publishing workflows for 125,000+ students across 650+ universities
 ---
  
