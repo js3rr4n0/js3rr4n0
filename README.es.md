@@ -44,9 +44,9 @@
 
 ### Experiencia
 
-- **Production Specialist** · Cognella Academic Publishing (2025–actualidad)
+- **Production Specialist** · Cognella Academic Publishing (2025–actualidad)<br>
   Flujos de publicación digital para más de 125,000 estudiantes en más de 650 universidades.
-- **Fundador y Gerente General** · Animation Store SV (2019–actualidad)
+- **Fundador y Gerente General** · Animation Store SV (2019–actualidad)<br>
   Desarrollo y opero las herramientas de e-commerce e inventario de un negocio de importación de coleccionables japoneses, con campañas en Meta Ads y TikTok.
 
 ### Formación
