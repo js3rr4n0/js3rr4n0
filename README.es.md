@@ -38,6 +38,8 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-00E5BF?style=flat&logo=postgresql&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -52,7 +54,7 @@
 ### Experiencia
 
 - **Production Specialist** · Cognella Academic Publishing (2025–actualidad · 1 año y 4 meses)<br>
-  Publicación digital para más de 125,000 estudiantes en más de 650 universidades: diseño de prompts de IA para automatizar tareas editoriales, depuración de sitios de libros en Pressbooks (WordPress), estilos CSS personalizados y el manual interno de procedimientos del equipo.
+  Más de 250 lanzamientos editoriales para más de 125,000 estudiantes en más de 650 universidades: diseño de prompts de IA para automatizar tareas editoriales, depuración de sitios de libros en Pressbooks (WordPress), estilos CSS personalizados y el manual interno de procedimientos del equipo.
 - **Social Media Manager** · Universidad Don Bosco (2023–actualidad · 3 años)<br>
   Dashboards de métricas y reportes de desempeño para el Instagram de la universidad.
 - **Fundador y Gerente General** · Animation Store SV (2019–actualidad · 7 años)<br>
