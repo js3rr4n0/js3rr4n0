@@ -51,11 +51,11 @@
 
 ### Experiencia
 
-- **Production Specialist** · Cognella Academic Publishing (2025–actualidad)<br>
+- **Production Specialist** · Cognella Academic Publishing (2025–actualidad · 1 año)<br>
   Publicación digital para más de 125,000 estudiantes en más de 650 universidades: diseño de prompts de IA para automatizar tareas editoriales, depuración de sitios de libros en Pressbooks (WordPress), estilos CSS personalizados y el manual interno de procedimientos del equipo.
-- **Social Media Manager** · Universidad Don Bosco (2023–actualidad)<br>
+- **Social Media Manager** · Universidad Don Bosco (2023–actualidad · 3 años)<br>
   Dashboards de métricas y reportes de desempeño para el Instagram de la universidad.
-- **Fundador y Gerente General** · Animation Store SV (2019–actualidad)<br>
+- **Fundador y Gerente General** · Animation Store SV (2019–actualidad · 7 años)<br>
   Desarrollo y opero las herramientas de e-commerce e inventario de un negocio de importación de coleccionables japoneses, con campañas en Meta Ads y TikTok.
 
 ### Formación
