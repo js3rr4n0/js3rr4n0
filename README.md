@@ -60,7 +60,7 @@
 
 ### Education
 
-- **B.S. in Software Development Engineering** · Universidad Católica de El Salvador (2025)
+- **B.S. in Software Development Engineering** (2025)
 - **Technician in Digital Marketing** · Universidad Don Bosco (2024)
 - **GCI Data Science Program** · Matsuo-Iwasawa Lab, University of Tokyo (2026)
 - **English** · C2 Proficient (EF SET)

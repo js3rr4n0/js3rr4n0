@@ -60,7 +60,7 @@
 
 ### Formación
 
-- **Ingeniería en Desarrollo de Software** · Universidad Católica de El Salvador (2025)
+- **Ingeniería en Desarrollo de Software** (2025)
 - **Técnico en Mercadeo Digital** · Universidad Don Bosco (2024)
 - **Programa GCI de Ciencia de Datos** · Matsuo-Iwasawa Lab, Universidad de Tokio (2026)
 - **Inglés** · C2 (EF SET)
