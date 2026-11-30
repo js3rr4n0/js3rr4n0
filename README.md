@@ -11,6 +11,7 @@
 | Project | What it is | Built with | Links |
 |---|---|---|---|
 | **EgresadoApp** | Graduation-project management system for universities, with dashboards for admins, students, coordinators and advisors | Next.js 16, React 19, Drizzle, Neon | [Live demo](https://egresado-app.vercel.app) · [Code](https://github.com/js3rr4n0/EgresadoApp) |
+| **DentaCare** | Management system for dental clinics, in daily use at a clinic in Santa Ana | Next.js, Vercel | [Live demo](https://dental-kappa-smoky.vercel.app) |
 | **Deska** | Gamified job-application tracker: kanban board, live sync across devices, 12 themes and 596 automated tests | Next.js, NestJS, Socket.IO, Supabase | [Live demo](https://jobtrack-web-five.vercel.app) · [Code](https://github.com/js3rr4n0/Jobtrack) |
 | **Cuentas Claras** | Offline-first personal finance app: spending, savings, credit cards, debt payoff planner and receipt scanning | PWA, JavaScript, Tesseract.js | [Live demo](https://cuentas-two-rust.vercel.app) · [Code](https://github.com/js3rr4n0/Cuentas) |
 | **CoupleGames** | Real-time multiplayer game table for phones: six full games where the server keeps every hand secret | Next.js, TypeScript | [Live demo](https://couple-games-tau.vercel.app) · [Code](https://github.com/js3rr4n0/CoupleGames) |
@@ -20,8 +21,12 @@
 
 | Project | What it is | Link |
 |---|---|---|
-| **AlquilasYa** | Rental platform for El Salvador, currently in pre-launch with a waitlist | [alquilasya.com](https://alquilasya.com) |
+| **AlquilasYa** | Live rental marketplace covering all 14 departments of El Salvador: full price upfront, verified accounts, private messaging, listing moderation, admin analytics and paid featured listings via Wompi. Next.js 16, Neon, Wompi | [alquilasya.com](https://alquilasya.com) · [Code](https://github.com/js3rr4n0/Alquilasya) |
 | **Kuskal** | Real-estate platform for Salvadorans abroad to invest in housing projects back home | [kuskal.com](https://www.kuskal.com) |
+
+### Research
+
+- **URBANSA** (2026): machine-learning model (XGBoost) of urban expansion and land use in El Salvador, across 11,684 parcels. [Preprint on Zenodo](https://doi.org/10.5281/zenodo.24345449) · [ORCID](https://orcid.org/0009-0005-2559-1964)
 
 ---
 
@@ -39,20 +44,26 @@
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
 ---
 
 ### Experience
 
 - **Production Specialist** · Cognella Academic Publishing (2025–present)<br>
-  Digital publishing workflows for 125,000+ students across 650+ universities.
+  Digital publishing workflows for 125,000+ students across 650+ universities. Updated the team's internal procedures manual.
+- **Social Media Manager** · Universidad Don Bosco (2023–present)<br>
+  Metrics dashboards and performance reports for the university's Instagram.
 - **Founder & General Manager** · Animation Store SV (2019–present)<br>
   Built and run the e-commerce and inventory tools for a Japanese collectibles import business, with Meta Ads and TikTok campaigns.
 
 ### Education
 
-- **B.S. in Computer Systems Engineering** · Universidad Católica de El Salvador (2025)
+- **B.S. in Software Development Engineering** · Universidad Católica de El Salvador (2025)
 - **Technician in Digital Marketing** · Universidad Don Bosco (2024)
+- **GCI Data Science Program** · Matsuo-Iwasawa Lab, University of Tokyo (2026)
+- **English** · C2 Proficient (EF SET)
 
 ---
 

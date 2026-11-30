@@ -11,6 +11,7 @@
 | Proyecto | Qué es | Tecnologías | Enlaces |
 |---|---|---|---|
 | **EgresadoApp** | Sistema de gestión de trabajos de graduación para universidades, con paneles para administradores, egresados, coordinadores y asesores | Next.js 16, React 19, Drizzle, Neon | [Demo en vivo](https://egresado-app.vercel.app) · [Código](https://github.com/js3rr4n0/EgresadoApp) |
+| **DentaCare** | Sistema de gestión para clínicas dentales, en uso diario en una clínica de Santa Ana | Next.js, Vercel | [Demo en vivo](https://dental-kappa-smoky.vercel.app) |
 | **Deska** | Tablero gamificado para seguir postulaciones de empleo: kanban, sincronización en vivo entre dispositivos, 12 temas y 596 pruebas automatizadas | Next.js, NestJS, Socket.IO, Supabase | [Demo en vivo](https://jobtrack-web-five.vercel.app) · [Código](https://github.com/js3rr4n0/Jobtrack) |
 | **Cuentas Claras** | App de finanzas personales que funciona sin internet: gastos, ahorros, tarjetas, plan para pagar deudas y escaneo de facturas | PWA, JavaScript, Tesseract.js | [Demo en vivo](https://cuentas-two-rust.vercel.app) · [Código](https://github.com/js3rr4n0/Cuentas) |
 | **CoupleGames** | Mesa de juegos multijugador en tiempo real desde el teléfono: seis juegos completos donde el servidor mantiene en secreto las cartas de cada quien | Next.js, TypeScript | [Demo en vivo](https://couple-games-tau.vercel.app) · [Código](https://github.com/js3rr4n0/CoupleGames) |
@@ -20,8 +21,12 @@
 
 | Proyecto | Qué es | Enlace |
 |---|---|---|
-| **AlquilasYa** | Plataforma de alquileres para El Salvador, en prelanzamiento con lista de espera | [alquilasya.com](https://alquilasya.com) |
+| **AlquilasYa** | Marketplace de alquileres en producción en los 14 departamentos de El Salvador: precio total desde el inicio, cuentas verificadas, chat privado, moderación de anuncios, analítica para administradores y anuncios destacados pagados con Wompi. Next.js 16, Neon, Wompi | [alquilasya.com](https://alquilasya.com) · [Código](https://github.com/js3rr4n0/Alquilasya) |
 | **Kuskal** | Plataforma inmobiliaria para que salvadoreños en el exterior inviertan en proyectos de vivienda en el país | [kuskal.com](https://www.kuskal.com) |
+
+### Investigación
+
+- **URBANSA** (2026): modelo de aprendizaje automático (XGBoost) sobre expansión urbana y uso de suelo en El Salvador, con 11,684 parcelas. [Preprint en Zenodo](https://doi.org/10.5281/zenodo.24345449) · [ORCID](https://orcid.org/0009-0005-2559-1964)
 
 ---
 
@@ -39,20 +44,26 @@
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
 ---
 
 ### Experiencia
 
 - **Production Specialist** · Cognella Academic Publishing (2025–actualidad)<br>
-  Flujos de publicación digital para más de 125,000 estudiantes en más de 650 universidades.
+  Flujos de publicación digital para más de 125,000 estudiantes en más de 650 universidades. Actualicé el manual interno de procedimientos del equipo.
+- **Social Media Manager** · Universidad Don Bosco (2023–actualidad)<br>
+  Dashboards de métricas y reportes de desempeño para el Instagram de la universidad.
 - **Fundador y Gerente General** · Animation Store SV (2019–actualidad)<br>
   Desarrollo y opero las herramientas de e-commerce e inventario de un negocio de importación de coleccionables japoneses, con campañas en Meta Ads y TikTok.
 
 ### Formación
 
-- **Ingeniería en Sistemas Informáticos** · Universidad Católica de El Salvador (2025)
+- **Ingeniería en Desarrollo de Software** · Universidad Católica de El Salvador (2025)
 - **Técnico en Mercadeo Digital** · Universidad Don Bosco (2024)
+- **Programa GCI de Ciencia de Datos** · Matsuo-Iwasawa Lab, Universidad de Tokio (2026)
+- **Inglés** · C2 (EF SET)
 
 ---
 
