@@ -52,7 +52,7 @@
 ### Experience
 
 - **Production Specialist** · Cognella Academic Publishing (2025–present)<br>
-  Digital publishing workflows for 125,000+ students across 650+ universities. Updated the team's internal procedures manual.
+  Digital publishing for 125,000+ students across 650+ universities: AI prompt design to automate editorial tasks, debugging Pressbooks (WordPress) book sites, custom CSS themes, and the team's internal procedures manual.
 - **Social Media Manager** · Universidad Don Bosco (2023–present)<br>
   Metrics dashboards and performance reports for the university's Instagram.
 - **Founder & General Manager** · Animation Store SV (2019–present)<br>
